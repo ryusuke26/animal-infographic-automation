@@ -1,6 +1,6 @@
 # Firefly Squid / ホタルイカ
 
-Status: **completed, local-ready** (2026-12-09; Japanese attempt 1 not adopted for figure 2 anatomy, Japanese retry 1 and English first attempt accepted; no Git/GitHub/X action)
+Status: **completed, published** on GitHub 2026-12-09 (content b924aa6; user-authorized; no X action) (2026-12-09; Japanese attempt 1 not adopted for figure 2 anatomy, Japanese retry 1 and English first attempt accepted; no Git/GitHub/X action)
 
 Workflow mode: `Quality Run`
 
