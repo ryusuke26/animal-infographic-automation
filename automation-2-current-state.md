@@ -1,5 +1,5 @@
 # Automation 2 Current State
-Updated: 2026-12-26T13:09:55+09:00
+Updated: 2026-12-26T13:47:18+09:00
 
 Replace this snapshot on each run. Keep dated events in daily-quality-loop.md.
 [Earlier state and closeout history](history/automation-2-state-through-2026-12-26.md) is archival only.
@@ -12,8 +12,9 @@ Replace this snapshot on each run. Keep dated events in daily-quality-loop.md.
 - No standing GitHub or X publication authorization.
 
 ## Latest completed package
-- [Capybara / カピバラ](infographic-packages/2026-12-19-capybara/images/capybara_japanese_posting_2026-12-19.png) completed 2026-12-26, local-ready. Both posters, posting sets and eight sidecars passed QA. GitHub and X unpublished.
+- [Capybara / カピバラ](infographic-packages/2026-12-19-capybara/images/capybara_japanese_posting_2026-12-19.png) completed 2026-12-26, local-ready. Both posters, posting sets and eight sidecars passed QA.
 - Cork Oak is also local-ready. Use INDEX for the full archive.
+- [GitHub gallery](gallery/CATALOG.md) published in 5676ea5 with 202 bilingual works. For Capybara and Cork Oak only gallery material was published. Full packages stay local and X is unpublished.
 
 ## Weekly visual reflection
 - Last completed review week: 2026-W52, recorded 2026-12-26 in daily-quality-loop.md. Next adjustment: none. Check the ledger before adding a weekly review.
