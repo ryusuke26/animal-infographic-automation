@@ -6,11 +6,12 @@ from __future__ import annotations
 import argparse
 from datetime import date
 import re
-import struct
 import subprocess
 import sys
 from pathlib import Path
 
+from PIL import Image, ImageChops, ImageOps
+from normalize_poster import DEFAULT_SIZE
 from validate_direct_poster import validate_direct_poster
 
 
@@ -28,7 +29,6 @@ LANGUAGES = {
     "ja": "japanese",
     "en": "english",
 }
-PNG_SIGNATURE = b"\x89PNG\r\n\x1a\n"
 ACTIVE_EXCLUDE_WORDS = (
     "superseded",
     "rejected",
@@ -104,7 +104,8 @@ def find_field(text: str, label: str) -> str | None:
 
 def parse_locked_copy(path: Path, errors: list[str]) -> list[str]:
     text = read_utf8(path, errors)
-    if not text:
+    if not text.strip():
+        errors.append(f"{path}: empty copy")
         return []
 
     title = find_field(text, "Title")
@@ -168,7 +169,8 @@ def parse_locked_copy(path: Path, errors: list[str]) -> list[str]:
 
 def parse_prompt_text(path: Path, errors: list[str]) -> list[str]:
     text = read_utf8(path, errors)
-    if not text:
+    if not text.strip():
+        errors.append(f"{path}: empty prompt")
         return []
 
     lines = text.splitlines()
@@ -210,16 +212,34 @@ def validate_prompt_lock(package: Path, errors: list[str]) -> None:
 
 
 def png_dimensions(path: Path) -> tuple[int, int]:
-    with path.open("rb") as handle:
-        header = handle.read(24)
-    if len(header) < 24 or not header.startswith(PNG_SIGNATURE):
-        raise ValueError("not a PNG file")
-    return struct.unpack(">II", header[16:24])
+    with Image.open(path, formats=["PNG"]) as image:
+        image.verify()
+    with Image.open(path, formats=["PNG"]) as image:
+        image.load()
+        return image.size
+
+
+def validate_posting(path: Path, source: Path | None, errors: list[str]) -> None:
+    try:
+        size = png_dimensions(path)
+        if size != DEFAULT_SIZE:
+            errors.append(f"{path}: expected posting PNG 1024x1536, got {size}")
+            return
+        if source:
+            with Image.open(source) as original, Image.open(path) as posting:
+                expected = ImageOps.exif_transpose(original).convert("RGB").resize(
+                    DEFAULT_SIZE, Image.Resampling.LANCZOS
+                )
+                if (posting.convert("RGBA").getchannel("A").getextrema() != (255, 255)
+                        or ImageChops.difference(expected, posting.convert("RGB")).getbbox()):
+                    errors.append(f"{path}: pixels differ from normalized {source.name}")
+    except (OSError, ValueError, SyntaxError, Image.DecompressionBombError) as exc:
+        errors.append(f"{path}: cannot decode or compare PNG: {exc}")
 
 
 def is_active_png(path: Path) -> bool:
-    name = path.name.lower()
-    return not any(word in name for word in ACTIVE_EXCLUDE_WORDS)
+    tokens = re.split(r"[^a-z0-9]+", path.stem.lower())
+    return not any(word in tokens for word in ACTIVE_EXCLUDE_WORDS)
 
 
 def is_vertical_two_to_three(width: int, height: int) -> bool:
@@ -336,9 +356,9 @@ def validate_pngs(
         if not posting:
             errors.append(f"{images}: no active {word} posting PNG found")
         if len(direct) > 1:
-            warnings.append(f"{images}: multiple active {word} direct PNGs found: {[p.name for p in direct]}")
+            errors.append(f"{images}: multiple active {word} direct PNGs found: {[p.name for p in direct]}")
         if len(posting) > 1:
-            warnings.append(f"{images}: multiple active {word} posting PNGs found: {[p.name for p in posting]}")
+            errors.append(f"{images}: multiple active {word} posting PNGs found: {[p.name for p in posting]}")
 
         for path in direct:
             if strict_direct_gate:
@@ -355,13 +375,8 @@ def validate_pngs(
                     )
 
         for path in posting:
-            try:
-                width, height = png_dimensions(path)
-            except (OSError, ValueError) as exc:
-                errors.append(f"{path}: cannot read PNG dimensions: {exc}")
-                continue
-            if (width, height) != (1024, 1536):
-                errors.append(f"{path}: expected posting PNG 1024x1536, got {width}x{height}")
+            source = direct[0] if strict_direct_gate and len(direct) == 1 else None
+            validate_posting(path, source, errors)
 
 
 def validate_required_files(
@@ -376,6 +391,8 @@ def validate_required_files(
         path = package / name
         if not path.is_file():
             errors.append(f"{path}: required file is missing")
+        elif not read_utf8(path, errors).strip():
+            errors.append(f"{path}: required file is empty")
 
 
 def validate_text_whitespace(package: Path, errors: list[str]) -> None:
@@ -492,10 +509,22 @@ def validate_public_naming_and_evidence(
     sources_path = package / "sources-qa.md"
     if sources_path.is_file():
         sources = read_utf8(sources_path, errors)
-        if "IUCN check:" not in sources:
-            warnings.append(
-                f"{sources_path}: missing structured 'IUCN check:' evidence record"
-            )
+        records = re.findall(r"(?im)^[ \t*-]*IUCN check:[ \t]*(.*)$", sources)
+        record = records[-1].strip() if records else ""
+        current = (package_date_for(package) or date.max) >= date(2026, 11, 1)
+        if not record:
+            (errors if current else warnings).append(f"{sources_path}: missing 'IUCN check:' evidence record")
+        elif current:
+            no_record = re.search(r"No global IUCN assessment confirmed \(checked 20\d\d\)", record, re.I)
+            if not no_record:
+                for field, pattern in (
+                    ("scope", r"\bGlobal\b"),
+                    ("category", r"\b(?:(?-i:LC|NT|VU|EN|CR|EW|EX|DD)|Least Concern|Near Threatened|Vulnerable|Endangered|Extinct|Data Deficient)\b"),
+                    ("assessment date", r"assessed[ :]*\d{1,2} *[a-z]+ *(?:19|20)\d\d|assessed[ :]*(?:19|20)\d\d-\d\d-\d\d"),
+                    ("record ID or URL", r"T\d+A\d+|iucnredlist\.org/(?:species|en)/\d+/\d+"),
+                ):
+                    if not re.search(pattern, record, re.I):
+                        errors.append(f"{sources_path}: IUCN check missing {field}")
         if (
             "IUCN check: confirmed via official partner/fallback route" in sources
             and "Public source-note caveat:" not in sources

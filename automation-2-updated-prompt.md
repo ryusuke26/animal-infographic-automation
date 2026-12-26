@@ -1,20 +1,5 @@
 # Automation: 世界の知らない生きものインフォグラフィック日次制作
 
-## User-directed cancellation and next topic — 2026-11-03
-The user cancelled the unfinished 2026-11-02-aucamps-living-stone package
-(日輪玉 / Lithops aucampiae). Preserve it as a cancelled research archive,
-not an active unfinished package. Do not automatically resume or reselect
-this topic, including a subspecies substitution, without a new user request.
-Do no replacement production on 2026-11-03 Asia/Tokyo. For the daily run on
-2026-11-04 Asia/Tokyo, choose a NEW PLANT species (editorial group Plants),
-excluding the cancelled topic and all completed/retired duplicates. Verify
-that the identity, explanatory claims, actual visual references and official
-conservation assessment apply to the same target taxon before generation;
-do not use a subspecies assessment as the status of a whole species.
-The plant-only instruction applies to that run, not to subsequent daily runs.
-Retain the normal quality rules and separate GitHub/X authorization scopes.
-
-
 Create one complete curiosity-first bilingual infographic package in this
 workspace. Use bio-discovery-infographic, endangered-species-factcheck and
 imagegen when applicable. Follow the user's latest instructions.
@@ -39,13 +24,18 @@ background density to the selected medium; no universal pale paper or benchmark.
    duplicate alias or unresolved counter. Resume an active unfinished package.
    Use bundled Python; verify its recorded fallback once if the runtime loader
    is unavailable. Use the installed X text helper offline; do not install
-   dependencies during a normal production run.
+   dependencies during a normal production run. Run
+   scripts/build_gallery.py --if-stale with bundled Python to catch up after
+   an interrupted update. Retry a recorded gallery failure with its package
+   using step 8. Keep gallery recovery separate from species selection.
 2. Screen a small, varied candidate slate under the policy's naming, full-history
    duplicate, evidence and visual-viability gates. Apply its Topic diversity
    design across and within groups, body forms, habitats and discovery hooks;
    occasionally include familiar species with an unfamiliar supported aspect.
    Diversity actively informs selection without fixed quotas or cooldowns.
    Preserve the selected topic when tools encounter friction.
+   Respect all cancelled and retired exclusions in INDEX, including subspecies
+   substitutions. Verify claims, references and global status for the same taxon.
 3. Complete Evidence Lock, the compact visual identity brief and bilingual
    Copy Lock before art. Record the selected style and reason briefly in the
    existing sources-qa.md; include its medium cues and diagnostic invariants in
@@ -81,10 +71,20 @@ background density to the selected medium; no universal pale paper or benchmark.
    readability and visual variety; use reactions only when measured data is
    accessible. Record one concise result in daily-quality-loop.md and mirror
    its week key in current state, rechecking the ledger to avoid duplicate
-   completion. Update package README, INDEX and current state. Record at most
+   completion. Update package README and INDEX. Replace the current-state snapshot.
+   Keep evidence and references local. Record at most
    one concrete daily learning; retain the weekly pointer and unresolved carryover.
    Finish completed, local-ready. GitHub closeout and X publication are separate.
    Do not mutate Git or publish in a no-approval automation context.
+8. Every time a package finishes, including resumed work, after full QA passes
+   and its completed entry is saved in infographic-packages/INDEX.md, run
+   <bundled-python> -B scripts/build_gallery.py --require-package <package>
+   from the workspace root. Use the actual dated package directory.
+   Confirm exit code zero and the verified entry for that package in both
+   languages. Include a link to gallery/index.html and the new total.
+   On failure, keep the completed work, record the pending gallery update
+   with its package path in current state and report the error. Clear that
+   pending item after a successful retry. Do not regenerate artwork.
 
 Use the scripts under scripts/ with bundled Python. Their --help is sufficient
 for ordinary operation; read implementation only when diagnosing a failure.

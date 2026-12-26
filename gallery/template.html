@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>世界の生きもの図鑑</title>
+<link rel="stylesheet" href="gallery.css">
+<header><div class="wrap line">
+<div class="brand"><svg width="43" height="46" viewBox="0 0 44 46" fill="currentColor" aria-hidden="true"><path d="M21 41C16 36 9 35 1 35V11c7 0 13 2 18 7v18C14 32 9 31 5 31V16l-2-.5V33c7 0 14 3 18 8ZM23 41c5-5 12-6 20-6V11l-3 1v21c-7 0-13 3-17 8Z"/><path d="M22 37C19 18 21 6 38 2c0 10-2 18-13 23 1-6 4-12 9-18-7 6-11 14-12 30Zm3-4c3-6 7-10 13-11v9c-5 0-9 1-13 4Z"/></svg><div><strong id="brand"></strong><small>THE NATURAL HISTORY COLLECTION</small></div></div>
+<nav><button id="saved" aria-pressed="false"></button><div class="switch"><button id="ja">日本語</button><button id="en">EN</button></div></nav>
+</div></header>
+<main class="wrap">
+<section id="feature" hidden><div class="illustration"></div><div class="intro">
+<span class="eyebrow">FEATURED SPECIES</span><h1 id="species"></h1><i id="latin"></i>
+<p id="lead"></p><button id="explore"></button></div></section>
+<section id="collection">
+<div class="line heading"><h2 id="heading"></h2><span id="total" aria-live="polite"></span><button id="random"></button></div>
+<div class="bar"><label id="searchBox"><input id="search" type="search" autocomplete="off"></label>
+<select id="group"></select><select id="areas"></select><select id="status"></select><select id="medium"></select>
+<select id="sort"></select></div>
+<div id="resetRow" hidden><button id="clear"></button></div>
+<div id="grid"></div>
+<p id="empty" hidden></p><button id="more" hidden></button>
+</section>
+<footer><span id="note"></span><a href="#" id="topLink"></a></footer>
+</main>
+<dialog id="viewer" aria-labelledby="detailName">
+<div class="view"><div class="picture"><img id="full" alt=""></div>
+<aside><div class="line"><div class="switch"><button id="vja">日本語</button><button id="ven">EN</button></div><button id="close"></button></div>
+<section><small id="no"></small><h2 id="detailName"></h2><i id="sci"></i><p id="hook"></p><dl id="meta"></dl></section>
+<div class="tools"><a id="original" target="_blank" rel="noopener"></a><button id="save"></button></div>
+<div class="line browse"><button id="prev"></button><span id="count"></span><button id="next"></button></div></aside></div>
+</dialog>
+<script id="data" type="application/json">/*ARCHIVE*/</script>
+<script src="gallery.js"></script>
+</html>

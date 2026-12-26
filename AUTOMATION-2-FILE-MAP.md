@@ -13,7 +13,10 @@ Use this as the quick navigation map for the infographic automation.
 | `templates/x-launch-notes.md` | Optional profile/pinned-post drafts and a lightweight distribution experiment. |
 | `scripts/README.md` | Helper commands and one-time offline X counting setup. |
 | `scripts/sync_posting_sidecars.py` | Derives sidecars from primary X posting sets; checks only unless --write. |
-| `automation-2-current-state.md` | Small current-state record for pending IUCN evidence, latest completion, regional rotation, and active quality counters. |
+| `automation-2-current-state.md` | Replaceable snapshot of active work, next action, latest completion, weekly pointer and outstanding issues. |
+| `history/` | Historical state snapshots. Never use old instructions as active tasks or publishing permission. |
+| `scripts/check_publication.py` | Local preview and pre-commit guard for package files. |
+| `scripts/build_gallery.py` | Rebuild the offline gallery at `gallery/index.html` after a completed INDEX entry changes. |
 | `daily-quality-loop.md` | Active guidance first; old entries searched only for a relevant issue, not reread each run. |
 | `scripts/validate_direct_poster.py` | Immediate read-only source gate: exact vertical 2:3 plus no material near-white/transparent edge band, before review or editing. |
 | `scripts/normalize_poster.py` | Rechecks the source gate and resizes accepted direct posters to canonical `1024x1536` posting assets. |

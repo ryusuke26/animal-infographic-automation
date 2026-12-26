@@ -398,8 +398,14 @@ year remains unavailable, keep Evidence Lock unresolved and the package
 Do not invent IUCN `NE`. When a completed official search finds no global
 assessment, use:
 
-- `IUCN世界評価は確認できず（2026年確認）`
-- `No global IUCN assessment confirmed (checked 2026)`
+- `IUCN世界評価は確認できず（YYYY年確認）`
+- `No global IUCN assessment confirmed (checked YYYY)`
+
+Substitute the actual search year in Asia/Tokyo. In sources-qa.md, use a single
+`IUCN check:` line with Global, category, Date Assessed (DD Month YYYY or
+YYYY-MM-DD) and record ID or official species URL. When a completed official
+search finds no global assessment, use the English checked-year phrase on
+that line with the search details. Blocked access alone never qualifies.
 
 Write:
 
@@ -672,8 +678,17 @@ run or extra daily report. Then update in one batch:
 - Automation memory and one short Daily Quality Loop entry.
 
 Record the broad region and editorial classification group in the package
-README and INDEX entry. Refresh both latest-eight rotation summaries in
-`automation-2-current-state.md`.
+README and INDEX entry. Replace the short current-state snapshot in place.
+Maintain a single active package or NONE, next action, latest completion,
+publication state, weekly pointer and unresolved issues. Derive the latest
+eight from INDEX at preflight. Keep resolved issues and closeouts in the log.
+After each completed INDEX entry, run `<bundled-python> -B scripts/build_gallery.py --require-package <package>`.
+Confirm success and the verified bilingual entry before reporting the gallery updated.
+Keep the previous page on failure and record a pending retry in current state.
+Run `scripts/build_gallery.py --if-stale` at preflight to recover interrupted updates.
+Daily gallery updates stay local until the user requests GitHub publication.
+For a gallery release, include the HTML, Markdown catalog, assets and both
+poster languages. Verify every link against the Git tree before pushing.
 
 Mark the package `completed, local-ready`. GitHub publishing is a separate
 approval-enabled closeout.
@@ -741,8 +756,13 @@ No-approval automation runs stop at `local-ready`.
 
 In an approval-enabled closeout:
 
-1. stage only INDEX and the package folder;
-2. commit and push to `origin/master`;
+1. Preview `scripts/check_publication.py <package>` with bundled Python.
+   Review the content of INCLUDE files, stage only approved paths and INDEX.
+   Keep reference photos, screenshots and evidence local. For explicitly
+   approved exceptions, review the exact path in APPROVED_EXTRAS first.
+2. Run `scripts/check_publication.py --staged <package>`, inspect
+   `git diff --cached --name-status` and stop on any out-of-scope changes.
+   Repeat for the metadata commit. Commit and push to `origin/master`;
 3. verify `refs/heads/master`;
 4. update README/INDEX from `local-ready` to `published`;
 5. make the small metadata commit, push, and verify again.

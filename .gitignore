@@ -11,3 +11,10 @@ node_modules/
 
 # Local operational repair snapshots
 /repair-backups/
+
+# Local reference/evidence material. Existing tracked history stays intact.
+/infographic-packages/*/references/
+/infographic-packages/*/evidence/
+/infographic-packages/*/images/*screenshot*
+/gallery/*.tmp
+/gallery/thumbs/*.tmp

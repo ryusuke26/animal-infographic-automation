@@ -80,7 +80,9 @@ def validate_direct_poster(
 ) -> list[str]:
     errors: list[str] = []
     try:
-        with Image.open(source) as original:
+        with Image.open(source, formats=["PNG"]) as check:
+            check.verify()
+        with Image.open(source, formats=["PNG"]) as original:
             image = ImageOps.exif_transpose(original)
             width, height = image.size
             if require_exact_ratio and not is_exact_vertical_two_to_three(width, height):
@@ -94,7 +96,7 @@ def validate_direct_poster(
                     f"near-white/transparent blank band ({band.fraction:.1%} of "
                     "that axis); regenerate on a fresh full canvas"
                 )
-    except (OSError, ValueError) as exc:
+    except (OSError, ValueError, SyntaxError, Image.DecompressionBombError) as exc:
         errors.append(f"{source}: cannot inspect direct poster: {exc}")
     return errors
 
