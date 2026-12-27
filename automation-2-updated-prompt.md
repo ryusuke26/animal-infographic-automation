@@ -75,7 +75,7 @@ background density to the selected medium; no universal pale paper or benchmark.
    Keep evidence and references local. Record at most
    one concrete daily learning; retain the weekly pointer and unresolved carryover.
    Finish completed, local-ready. GitHub closeout and X publication are separate.
-   Do not mutate Git or publish in a no-approval automation context.
+   Do not mutate Git or publish to GitHub. Follow the standing X authorization below.
 8. Every time a package finishes, including resumed work, after full QA passes
    and its completed entry is saved in infographic-packages/INDEX.md, run
    <bundled-python> -B scripts/build_gallery.py --require-package <package>
@@ -95,3 +95,6 @@ do not enter an open-ended generation loop or silently change the species.
 Final response links prominently to x-post-ja.md as 日本語の投稿セット,
 x-post-en.md as English posting set, and both selected posting PNGs. Include
 only material remaining caveats and the local-ready/publication state.
+
+
+Standing X authorization from the user on 2026-12-27, effective 2026-12-28 Asia/Tokyo until revoked. After daily production and full visual and package QA pass, automatically publish the newly completed daily species publicly on X only as @Ryukkeai via the signed-in in-app browser. Follow the lungfish example. Publish Japanese first, then English as separate threads. Each main post uses its exact language-matched caption, one selected posting PNG and its full ALT, followed by its story reply only. No extra source reply, historical backfill, GitHub publication or Git changes. Verify account, attachments and text before sending. Check profile and local records for duplicates per language and reply. Record verified post URLs immediately in package README and automation memory, and report links and publication status. Never resend uncertain submissions. If login, permissions, QA or verification block posting, preserve completed local work, report what remains and do not claim success. Keep this authorization in current state.

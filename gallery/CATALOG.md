@@ -1,6 +1,6 @@
 # 世界の生きもの図鑑
 
-全202作品。画像で日本語版、英名で英語版を開けるよ。[検索できる図鑑の使い方](README.md)
+全203作品。画像で日本語版、英名で英語版を開けるよ。[検索できる図鑑の使い方](README.md)
 
 Select a poster for Japanese or its English name for the English edition.
 
@@ -10,7 +10,7 @@ Select a poster for Japanese or its English name for the English edition.
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| [![カピバラ](thumbs/2026-12-19-capybara-ja.webp)](../infographic-packages/2026-12-19-capybara/images/capybara_japanese_posting_2026-12-19.png)<br>カピバラ<br>[Capybara](../infographic-packages/2026-12-19-capybara/images/capybara_english_posting_2026-12-19.png) | [![コルクガシ](thumbs/2026-12-16-cork-oak-ja.webp)](../infographic-packages/2026-12-16-cork-oak/images/cork_oak_japanese_posting_2026-12-16.png)<br>コルクガシ<br>[Cork Oak](../infographic-packages/2026-12-16-cork-oak/images/cork_oak_english_posting_2026-12-16.png) | [![ホタルイカ](thumbs/2026-12-01-firefly-squid-ja.webp)](../infographic-packages/2026-12-01-firefly-squid/images/firefly_squid_japanese_posting_2026-12-01.png)<br>ホタルイカ<br>[Firefly Squid](../infographic-packages/2026-12-01-firefly-squid/images/firefly_squid_english_posting_2026-12-01.png) |  |
+| [![プロトプテルス・アネクテンス](thumbs/2026-12-26-west-african-lungfish-ja.webp)](../infographic-packages/2026-12-26-west-african-lungfish/images/west_african_lungfish_japanese_posting_2026-12-26.png)<br>プロトプテルス・アネクテンス<br>[West African Lungfish](../infographic-packages/2026-12-26-west-african-lungfish/images/west_african_lungfish_english_posting_2026-12-26.png) | [![カピバラ](thumbs/2026-12-19-capybara-ja.webp)](../infographic-packages/2026-12-19-capybara/images/capybara_japanese_posting_2026-12-19.png)<br>カピバラ<br>[Capybara](../infographic-packages/2026-12-19-capybara/images/capybara_english_posting_2026-12-19.png) | [![コルクガシ](thumbs/2026-12-16-cork-oak-ja.webp)](../infographic-packages/2026-12-16-cork-oak/images/cork_oak_japanese_posting_2026-12-16.png)<br>コルクガシ<br>[Cork Oak](../infographic-packages/2026-12-16-cork-oak/images/cork_oak_english_posting_2026-12-16.png) | [![ホタルイカ](thumbs/2026-12-01-firefly-squid-ja.webp)](../infographic-packages/2026-12-01-firefly-squid/images/firefly_squid_japanese_posting_2026-12-01.png)<br>ホタルイカ<br>[Firefly Squid](../infographic-packages/2026-12-01-firefly-squid/images/firefly_squid_english_posting_2026-12-01.png) |
 
 ## 2026-11
 

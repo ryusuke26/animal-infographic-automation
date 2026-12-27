@@ -2679,3 +2679,38 @@ Full packageQA, four1024x1536PNGs/pixel-identical pairs, eight offline sidecars,
 
 - Daily: issue: Japanese attempt 1 drew the figure-2 underside view with the lit arms growing from the rear of the mantle and no fins; a same-chat figure-2-only fix request (all arms from the head, fins at the rear) was accepted with text unchanged. English first attempt accepted.
 
+
+## 2026-12-16T12:30:11+09:00 — Cork Oak finish
+
+[weekly-style-review: 2026-W51] completed — Compared accepted Japanese posters at equal 280x420: 2026-11-14-gharial, 2026-11-15-caterpillar-fungus, 2026-11-18-wood-frog, 2026-11-20-narwhal, 2026-11-23-common-potoo, 2026-12-01-firefly-squid, 2026-12-16-cork-oak. Current English pair also reviewed full/phone. Diagnostic silhouettes remain distinct, illustrated explanations are connected to their subjects; current larger type reads more readily than some older compact captions. Engraved/gouache, lithograph, collage, woodblock and charcoal treatments give variety; bright ochre cork linocut adds a clear bark texture treatment. No measured reaction data available; visual assessment only. Next adjustment: none, retain large title/explanation request.
+
+Daily package completed, local-ready; no retries, no new daily rule. Historical browser media-export latency remains unresolved. No Git/GitHub/X mutation.
+
+## 2026-12-19T21:45:04.7236128+09:00 — Capybara evidence hold
+
+Selected Hydrochoerus hydrochaeris after varied capybara/sunfish/loon slate, latest-eight/twenty scan and full-history alias exclusion. Species-specific communal nursing and waterline morphology supported by ADW/Tokyo Zoo. Official IUCN date/current fields remain unreadable: web retrieval errors, unavailable browser (empty inventory), sandbox DNS failure followed by one permitted direct HTTP403 response; focused PDF search found citations only. Preserved research in 2026-12-19-capybara as needs review, with no inferred footer, Copy Lock, prompts, art or posting sets. Next run resumes the same species and checks official evidence first. No new daily learning/rule. W51 ledger already completed and preserved, no repeat reflection. Historical browser media-export latency unresolved. No Git/GitHub/X mutation; existing Cork Oak changes preserved.
+
+
+## 2026-12-24T11:35:32.980685+09:00 — Capybara evidence hold rechecked
+Resumed 2026-12-19-capybara; official page/PDF/DOI unavailable through web, no connected browser, permitted direct request HTTP403 after sandbox DNS failure. Secondary date lead not substituted for official Date Assessed. Evidence Lock unresolved; no Copy Lock/art/posts/QA pass claimed. Same species retained, no new daily rule. W52 reflection awaits a successful daily package, W51 ledger preserved; historical export-latency carryover unresolved. Existing Cork Oak and pre-existing files preserved. No Git/GitHub/X action.
+
+
+## 2026-12-26T12:35:27.453276+09:00 — Capybara official evidence hold rechecked
+Resumed 2026-12-19-capybara without substitution. Official IUCN canonical species page, /en route, matching PDF route and DOI failed via web retrieval; focused searches returned secondary citations only. Browser inventory was empty and iab unavailable. Direct sandbox request failed DNS; one permitted network retry returned HTTP 403 (Forbidden). No automatic-approval rejection. Current category, global scope and Date Assessed remain unverified. Evidence Lock remains unresolved; no art/posting sets or validation pass. W52 review remains pending first successful completion; W51 marker and historical export-latency carryover preserved. No new daily rule and no Git mutation/GitHub/X action.
+
+
+## 2026-12-26T12:45:49.834745+09:00 — Capybara official-access hold resolved
+User-provided official assessment PDF physical pp1-2 and website screenshot agree: Global LC ver3.1, assessed 1 March 2016, published 2016, T10300A22190005. Preserved artifacts byte-identically. PDF generation/access/print dates are not the assessment date; secondary February lead superseded. Updated README/sources-qa/INDEX/state. Visual Evidence Lock/Copy Lock and art remain pending; no completion, weekly-review marker, Git mutation or publication.
+
+
+## 2026-12-26T12:55:33.837607+09:00 — Capybara completed, local-ready
+User-provided official IUCN evidence unlocked the Capybara package. Inspected three roles for visual identity, locked shared nursing / waterline / toe webbing and accepted both direct gouache posters at full size and 342x513 after sequential review. Both pairs 1024x1536 and pixel-identical, eight sidecars synchronized, full package QA passed. No Git/GitHub/X action.
+
+[weekly-style-review: 2026-W52] completed — Reviewed comparable 270x405 Japanese posters: 2026-11-15-caterpillar-fungus, 2026-11-18-wood-frog, 2026-11-20-narwhal, 2026-11-23-common-potoo, 2026-12-01-firefly-squid, 2026-12-16-cork-oak, 2026-12-19-capybara. Distinct shapes carry across lithograph, collage, woodblock, chalk, linocut and gouache. Some older detailed captions are tight at this size; the current large three bands make the nursing, waterline and foot easy to track. Current English checked for matching composition and readability. No measured reaction data. Next adjustment: none; retain existing large explanation guidance.
+
+
+## 2026-12-27 — West African Lungfish completed, local-ready
+- Resumed the active 2026-12-26 package; no new topic selected. Rechecked FishBase and archived/inspected two real identity photos. Direct sandbox DNS failed; one permitted direct transfer saved both files in about 12 seconds. Historical browser media-export latency stays unverified.
+- Oil-impasto Japanese poster first, then paired English. Japanese needed one targeted edit and a policy-authorized local correction of one retained wrong glyph (蘭 -> 繭), bounded to a 29x28 rectangle; rechecked all defining features and nine strings. English first attempt accepted. Both direct-source gates, full/phone visual reviews, normalized pixel correspondence, eight sidecars and full package QA passed.
+- Weekly 2026-W52 completed marker rechecked and reused; no duplicate review. One daily learning: for a single localized generated glyph defect retained after the allowed retry, the existing text-safe repair permission can preserve accepted integrated artwork; disclose the exact changed bounds. No new rule added. No Git mutation, GitHub or X publication.
+- Closeout time: 2026-12-27T20:51:04.092782+09:00. Gallery rebuild after the completed INDEX entry exited zero and verified both languages: 203 bilingual entries / 406 posters.
