@@ -1,6 +1,6 @@
 # White-throated Dipper / ムナジロカワガラス
 
-Status: **completed, local-ready; published on X**. GitHub closeout in progress.
+Status: **completed, published on GitHub and X**.
 Completed2026-12-28 Asia/Tokyo.
 Workflow mode: Quality Run
 Editorial classification group: Birds
@@ -39,3 +39,5 @@ Real identityphotos, localonly:references/bto-adult.jpg (TomStreeter/BTO) and re
 - [english source/context backup](images/white_throated_dipper_english_posting_2026-12-28.source-note.txt)
 
 Full packageQA passed: fourcanonical1024x1536PNGs, pixel-identical direct/postingpairs, eightsynchronizedsidecars and allREADMElinks. Sourcegates and mechanicalchecks supplement biological/visualcomparison. [Local gallery](../../gallery/index.html):204bilingualentries/408posters; required-packagebuild exited0 and verifiedthisentry plusbothlanguagethumbnails. W53weeklyreflection completedonce. Evidence/referencephotos/diagnostics and unrelatedCorkOak/Capybaradrafts remainlocal.
+
+GitHub closeout verified 2026-12-28T22:56:02.419469+09:00: content commit f872768 and gallery/record commit4550590 were normally pushed to origin/master; actual remote matched4550590e63ad5938f913ac2e904991336d2f25f3. Native account selection was resolved. This final publication-state metadata follows in a separate commit; no artwork/copy/evidence changed. [GitHub package](https://github.com/ryusuke26/animal-infographic-automation/tree/master/infographic-packages/2026-12-28-white-throated-dipper) and [published gallery catalog](https://github.com/ryusuke26/animal-infographic-automation/blob/master/gallery/CATALOG.md).
