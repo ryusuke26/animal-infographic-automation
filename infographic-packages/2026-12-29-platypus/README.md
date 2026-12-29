@@ -1,6 +1,6 @@
 # Platypus / カモノハシ
 
-Status: **completed, local-ready; published on X; GitHub closeout authorized and pending**.
+Status: **completed, published on GitHub and X**.
 Completed 2026-12-29 Asia/Tokyo.
 Workflow mode: Quality Run
 Editorial classification group: Mammals
@@ -47,4 +47,6 @@ Real identityphotos, localonly: references/museum-whole.jpg (David de Groot/Aust
 
 Four canonical1024x1536PNGs, pixel-identical normalized direct/postingpairs, eightsynchronizedUTF8sidecars and fullpackageQA/offlineofficialtwitter-text checks passed before X. Mechanical checks supplement independent visual/biological review. [Gallery](../../gallery/index.html):205bilingualentries/410posters; required-packagebuild exited0 and verifiedthisentry/boththumbnails. W53weeklyreflection alreadycomplete, no duplicate review.
 
-The user separately authorized GitHub publication after X completion. Scoped package/gallery/production-record closeout pending; internal evidence/photos/diagnostics and unrelated earlier drafts must remainlocal. No GitHubsuccess claimed until actual remote verification.
+The user separately authorized GitHub publication after X completion. Scoped package/gallery/production-record content and gallery commits published and actual remote verified. Internal evidence/photos/diagnostics and unrelated earlier drafts remainlocal.
+
+GitHub closeout verified 2026-12-30T00:04:57.010047+09:00: packagecontent f3b8eea and gallery/records09ec8f6 normally pushed to origin/master. Actualremote matched 09ec8f687d1b2ca2ead52508129002a0c8dc17cf, independently equal to localHEAD. This published-state metadata follows in a separate commit. [GitHub package](https://github.com/ryusuke26/animal-infographic-automation/tree/master/infographic-packages/2026-12-29-platypus) and [205-work gallery](https://github.com/ryusuke26/animal-infographic-automation/blob/master/gallery/CATALOG.md).
