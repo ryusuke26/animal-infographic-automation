@@ -1,6 +1,6 @@
 # Giant Sequoia / ジャイアントセコイア
 
-Status: **completed, local-ready; published on X**.
+Status: **completed, published on GitHub and X**.
 Completed2026-12-30 Asia/Tokyo.
 Workflow mode: Quality Run
 Editorial classification group: Plants
@@ -31,7 +31,7 @@ Official Global EN assessed18April2011, published2013, Needs updating. Fire is o
 
 ## Publication
 Full visual and package QA passed. Published publicly as @Ryukkeai: Japanese main + one story, then separate English main + one story; four verified URLs below. Each main used exact locked caption, one selected language-matchedPNG and fullALT (JA318/EN867characters). Each story exactlockedcopy, no attachments/source reply. Native accessibility sends each performed once, with public result verified before proceeding; no uncertain submissions or resend. Profile count510before/514after; two new mains each show exactlyone reply, bothstory URLs verified in their parent conversations; no duplicate observed. Taxon search before posting found no results; previous Platypus untouched. No deletion/backfill, Git mutation or GitHub publication.
-GitHub not published; Git untouched. [Gallery](../../gallery/index.html):206bilingualentries/412posters; required-package build exited0, entry and bothlanguage thumbnails verified.
+GitHub content published following the separate user request; original daily production left Git untouched. [Gallery](../../gallery/index.html):206bilingualentries/412posters; required-package build exited0, entry and bothlanguage thumbnails verified.
 
 - X ja-main: https://x.com/Ryukkeai/status/2138084125055861237 — publicly verified as @Ryukkeai at 2026-12-30T10:26:30.129458+09:00; do not resend.
 
@@ -41,6 +41,10 @@ GitHub not published; Git untouched. [Gallery](../../gallery/index.html):206bili
 
 - X en-story: https://x.com/Ryukkeai/status/2138084944085946514 — publicly verified as @Ryukkeai at 2026-12-30T10:29:27.038085+09:00; do not resend.
 
-## GitHub closeout authorized
+## Verified GitHub publication
 
-The user requested publication in voice after the verified X closeout. This authorizes the current Giant Sequoia public package, gallery and production/publication records. Content push pending; no remote success claimed. Private evidence/reference/diagnostic files and unrelated older package drafts remain local. Public artwork/copy unchanged.
+The user separately requested GitHub publication in voice after the verified X closeout. Public package, gallery and scoped production records were committed in `d1c3277c220746d8b639083c2cb81765bb5033f4` and pushed normally to existing origin/master. The original waiting push completed successfully; actual remote refs/heads/master was independently verified equal to the local commit before marking this package published. No active content push or required account-selection step remains. Final publication metadata is recorded separately.
+
+[Public package](https://github.com/ryusuke26/animal-infographic-automation/tree/master/infographic-packages/2026-12-30-giant-sequoia) · [Gallery catalog](https://github.com/ryusuke26/animal-infographic-automation/blob/master/gallery/CATALOG.md)
+
+All824 gallery original/thumbnail uses and navigation files were checked against the staged Git tree;206bilingual entries/412posters. Exactly20public package files,2new thumbnails and5gallery/production records were included in the content commit. Evidence, references, diagnostics and unrelated older drafts stay local. All4art hashes unchanged. No forced push, new credential/access configuration, X resend or deletion. Account-selection wait resolved; the credential mechanism is not inferred from push success.
