@@ -2749,3 +2749,12 @@ X final verification recorded 2026-12-29T22:57:20.887950+09:00; no publicURLs ve
 ## 2026-12-30T00:04:57.010047+09:00 — Platypus authorized GitHub content published
 - Packagef3b8eea/gallery-records09ec8f6 normallypushed, actualremote/localHEAD verified09ec8f687d1b2ca2ead52508129002a0c8dc17cf. Gallery205bilingualentries/410posters, all820original/thumbnailuses andcataloglinksresolveintheGittree. Privateevidence/photos/diagnostics/unrelatedolderdraftsexcluded. X4verifiedURLs preserved. No art/copychange/newweeklyreview/PR/forcepush/configcredentialchange. Finalpublicationmetadata follows.
 - GCMaccountselection waitresolved; nativeinspectiontoolcall overran1234.81seconds thenexpired. Pushcompletedmeanwhile; collectedoriginalsuccess, norepeatedpush. No hardtimeoutclaimed.
+
+
+## 2026-12-30T10:23:42.338558+09:00 — Giant Sequoia Quality Run
+- Completed `2026-12-30-giant-sequoia`, Plants/North America; bothinitialwoodcuts accepted,0retries,allvisual/packageQA passed; completedlocal-ready. W53completedmarker rechecked/reused. Galleryrequired-package next; Xstandingauthorization afteraccount/duplicatecheck. NoGitmutation.
+- issue: browserphotoexport ignored timeout expectations and expired after329.77s, no file path; priority:referenceaccess; cause:uninterruptible media transfer, not a proven missing species reference; next_action: stoppedtransferroute, used real on-page trunk/cone photographs and exact-taxon descriptions with localtranscription; tomorrow_change: prefer an already usable local file or observed direct media route, do not claim timeout enforcement. No policychange.
+
+Closeout 2026-12-30T10:30:43.714945+09:00: gallery required-package exit0,206bilingualentries/412posters. All4GiantSequoiaXposts verified;JAfirst/onePNGfullALT/main+one storyeach,profile510to514/no duplicateobserved/noresend. URLs inREADME. Art/copyhashes unchanged;Git/GitHubuntouched.
+
+GitHub closeout authorized 2026-12-30T10:40:53.314983+09:00: user requested publication in voice after X completion; current GiantSequoia publicpackage/gallery/scopedrecords only, contentpush pending. Artwork/copy unchanged; evidence/diagnostics/olderdrafts staylocal.

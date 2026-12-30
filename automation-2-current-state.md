@@ -1,28 +1,31 @@
 # Automation 2 Current State
-Updated: 2026-12-30T00:04:57.010047+09:00
+Updated: 2026-12-30T10:30:43.714945+09:00
 
-Replace this snapshot on each run. Keep dated events in daily-quality-loop.md.
+Replace this snapshot each run; dated history in daily-quality-loop.md.
 
 ## Workflow
 - Active unfinished daily package: NONE.
-- Next action: choose a newdaily topic afterfull-history naming/exclusions andlatest8/20diversity checks. Do not recreateplatypus or resend anyofits4verifiedXposts.
-- Mode: Quality Run, exactvertical2:3 Japanesefirst thenEnglish, three numbered illustrated explanations. Productionpolicy authoritative.
-- Exclusions: allretired/cancelledINDEXentries includingAucamp'sLivingStone/CoconutCrab; SundaColugohistoricalhumanreviewhold retained.
+- Next action: select a new daily species after full-history naming/exclusions and latest8/20 diversity checks. Never recreate Giant Sequoia/Platypus or resend their verified posts.
+- Mode: Quality Run; exact vertical2:3 Japanese first then English,3numbered illustrated explanations; production policy authoritative.
+- Exclusions: all retired/cancelledINDEX entries including Aucamp's Living Stone and Coconut Crab; historical Sunda Colugo human-review hold preserved.
 - Standing X authorization from the user on 2026-12-27, effective 2026-12-28 Asia/Tokyo until revoked. After daily production and full visual and package QA pass, automatically publish the newly completed daily species publicly on X only as @Ryukkeai via the signed-in in-app browser. Follow the lungfish example. Publish Japanese first, then English as separate threads. Each main post uses its exact language-matched caption, one selected posting PNG and its full ALT, followed by its story reply only. No extra source reply, historical backfill, GitHub publication or Git changes. Verify account, attachments and text before sending. Check profile and local records for duplicates per language and reply. Record verified post URLs immediately in package README and automation memory, and report links and publication status. Never resend uncertain submissions. If login, permissions, QA or verification block posting, preserve completed local work, report what remains and do not claim success. Keep this authorization in current state.
-- One-timeGitHubpublication requested in voice afterXcompletion fulfilled: scopedplatypus/gallery/records pushedandactualremoteverified. Future routineGitHubcloseout remainsseparatelyauthorized.
+- Separate user request in voice after daily/X completion authorizes GitHub closeout of the current Giant Sequoia public package, gallery and scoped records. Pending push; no remote success claimed.
 
 ## Latest completed package
-- [Platypus / カモノハシ](infographic-packages/2026-12-29-platypus/README.md), completed2026-12-29, published onGitHubandX.
-- Bothinitialgouachepostersaccepted, noartretry/repair. Five traits/nine strings/threeillustrated explanations/fullsize+342x513phone/four1024x1536pixelpairs/eightsidecars/fullpackageQA passed.
-- OfficialGlobalNT/ver3.1, assessed22April2014/published2016 T40488A21964009 Needs updating directlyinspected. TworealMuseumphotoslocalonly. Sensing/milk symbolic; clutchillustrative.
-- X Japanese main https://x.com/Ryukkeai/status/2137919855139713417 + story https://x.com/Ryukkeai/status/2137920157079232715; English main https://x.com/Ryukkeai/status/2137920857901277334 + story https://x.com/Ryukkeai/status/2137921074298015879. All4publicverified, matchingPNG/fullALT/main+exactlyone story each, Japanese first. Finalprofile506to510,2mains/2replies beforedipper, noduplicateobserved. No source/backfill/deletion. Initialuncertainty resolved afterexplicituserresendpermission; auto-reviewrejection notbypassed. No furtherXaction.
-- [Gallery](gallery/index.html):205bilingualentries/410posters; required-packagebuild exited0, verifiedentry/boththumbnails. Pendinggalleryrecovery:NONE.
+- [Giant Sequoia / ジャイアントセコイア](infographic-packages/2026-12-30-giant-sequoia/README.md): completed, local-ready; published on X.
+- Both initial woodcut posters accepted, zero retries/repairs;5features/9strings/3illustrated explanations/full+342x513phone/four1024x1536pixelpairs/8sidecars/fullpackageQA passed.
+- Official GlobalEN assessed18April2011/published2013, T34023A2840676 Needs updating. Qualitative cone/heat/growth studies; severe fire can kill adults. Real NPS trunk/cone photos observed on-page; transfer failed, local source notes preserved.
+- Gallery required-package build exited0 and verified2026-12-30-giant-sequoia in bothlanguages:206bilingualentries/412posters. Pendinggalleryrecovery:NONE.
 
 ## Weekly visual reflection
-- Last completed review week:2026-W53. Singlecompletedledgerentry rechecked/reused; no secondreview.
+- Last completed review week:2026-W53. Completed ledger marker rechecked/reused, no duplicate reflection.
 
 ## Unresolved carryover
-- Historicalbrowsermedia-exportlatencyunverified; today'sdirectsource/referencebundle6.73seconds, reusedwithoutbrowserexport. Englishnewtabnavigationstalled; existingtabcompletedX.
+- Browser downloadMedia photo transfer overran329.77seconds despite30s media/40s outer setting, continuation expired and no file path returned. Do not claim hard cancellation or successful local photo bundle. No repeated transfers; real on-page trunk/cone observations plus descriptions settled limited illustration. Historical media-export latency remains unresolved.
 
-## GitHub closeout
-- Contentf3b8eea/gallery-records09ec8f6 normalpushcompletedexit0; actualorigin/master independentlyequalled09ec8f687d1b2ca2ead52508129002a0c8dc17cf/localHEAD beforefinalmetadata. No activecontentpush. Finalpublished-statemetadata follows inaseparatecommit; no force/config/credentialchanges. NativeGCMaccountselection resolved, althoughinspectiontool stalled1234.81secondsandexpired. Originalsessioncollectedsuccess; no duplicatepushstarted.
+## Verified X publication
+- ja-main: https://x.com/Ryukkeai/status/2138084125055861237 — verified, do not resend.
+- ja-story: https://x.com/Ryukkeai/status/2138084414395728339 — verified, do not resend.
+- en-main: https://x.com/Ryukkeai/status/2138084721620099508 — verified, do not resend.
+- en-story: https://x.com/Ryukkeai/status/2138084944085946514 — verified, do not resend.
+- Japanese first, each main1matchingPNG/fullALT+exactly1story. Profile510to514;2newmains each1reply andbothstoryURLs verified. No duplicate observed. No uncertain submission/resend/source reply/backfill/deletion. GitHub closeout now user-authorized, content push pending.
