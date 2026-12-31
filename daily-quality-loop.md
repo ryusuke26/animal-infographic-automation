@@ -2774,3 +2774,7 @@ Daily Quality Loop
   cause: search indexing and the old species URL remained accessible after reassessment.
   next_action: followed the official latest Global link and locked the field-level assessment date before art.
   tomorrow_change: follow a not-latest warning to the current Global assessment before Copy Lock.
+
+## 2026-12-31T19:05:41.725967+09:00 — American Burying Beetle GitHub closeout
+
+Userauthorizedcontent074e7ec4693863a40a116ef81bdbc5df1a3c1353 normallypushed toorigin/master; actualremote independentlyequalbeforepublished-state update. RevalidatedfullpackageQA,publicationguard,whitespace,20publicpackagefiles/2thumbs/5records,all828galleryimageuses/navigation and4unchangedarthashes. Privateevidence/references/diagnostics andunrelatedolderdrafts staylocal. Existingpushcompletedexit0; commit-shell sandboxfailure resolved byapprovednormalretry withhookpreserved; no credential/configuration/forcechanges ornewXaction. Published-state metadata records this verified closeout.

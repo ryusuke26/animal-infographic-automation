@@ -1,6 +1,6 @@
 # American Burying Beetle / ニクロフォルス・アメリカヌス
 
-Status: **completed, local-ready; published on X**. GitHub unpublished for this daily package.
+Status: **completed, published on GitHub and X**.
 Workflow mode: Quality Run
 Editorial classification group: Insects
 Region: North America, U.S. meadow soil.
@@ -38,3 +38,8 @@ Full visual/package QA passed. Published as @Ryukkeai: Japanese main + exactly o
 - X en-story: https://x.com/Ryukkeai/status/2138569881964658867 — publicly verified as @Ryukkeai at 2026-12-31T18:36:22.047982+09:00; do not resend.
 
 Final live profile verified514to518, exactly4newposts and2newmains each1reply; all4URLs match local records, no duplicate observed.
+
+## Verified GitHub publication
+The user separately authorized GitHub publication after X completion. Content commit 074e7ec4693863a40a116ef81bdbc5df1a3c1353 was pushed normally to existing origin/master; actual remote refs/heads/master independently matched that commit before this published-state update. Package20publicfiles,2thumbnails and5production/galleryrecords included. Staged publication guard/whitespace/fullpackageQA and all828original-thumbnailuses/navigation against Gitindex passed. Four accepted art hashes unchanged. Localreferences/evidence/diagnostics and unrelatedhistoricaldrafts excluded. Initial sandbox commit shell failed; normal approved retry retained the validation hook. Existingpush completedexit0; no duplicatepush, force/configuration/credentialchanges or extraXaction. This separate metadata closeout follows the verified content publication.
+
+[Public package](https://github.com/ryusuke26/animal-infographic-automation/tree/master/infographic-packages/2026-12-31-american-burying-beetle) · [Gallery catalog](https://github.com/ryusuke26/animal-infographic-automation/blob/master/gallery/CATALOG.md)
