@@ -2762,3 +2762,15 @@ GitHub closeout authorized 2026-12-30T10:40:53.314983+09:00: user requested publ
 2026-12-30T10:43:04.866096+09:00 — GitHub content commitd1c3277 prepared with27scopedfiles,all824galleryuses/indexlinks checked,4arthashesunchanged. ONE normalpush26792 waits at observed GCM Select an account; no successyet, noduplicatepush/nativegetAppinspection. User account selection required.
 
 2026-12-30T10:57:23.325193+09:00 — GiantSequoia GitHub contentpublished: originalpush26792 completedexit0, contentd1c3277c220746d8b639083c2cb81765bb5033f4, actualremoteindependentlymatcheslocalHEAD beforepublishedmetadata. Accountselectionwaitresolved; mechanismnotinferred. All824galleryuses/206entries/412posters and4arthashes verified;27scopedfiles. No privateevidence/diagnostics/olderdrafts, force/configcredentialchanges orXresend.
+
+## 2026-12-31T18:37:26.807026+09:00 — American Burying Beetle Quality Run completed
+
+Completed2026-12-31-american-burying-beetle,Insects/NorthAmerican meadowsoil,completedlocal-ready/Xpublished. Latest8/20 andfullhistoryaliases foundcandidate-onlyOctober26; officiallatestGlobalVU A3ce ver3.1 assessed2December2025/published2026,T14760A21425637 directlyread; oldCRsuperseded. TwoMDCrealphotos/USFWS/ITIS lockparentalfeeding,burial,pronotalpatch; mainaddsadjacenteggs,storyfoodpreparation/secretions. Transparentkatakanatitle,nostandardJAPnameclaim. Bothinitialgouache/pencilpostersaccepted,zeroretries/repairs,5features/9strings/3illustratedexplanations/full+342x513phone/four1024x1536pixelpairs/8sidecars/fullpackageQA pass. Galleryexit0/bothlanguagesverified,207entries/414posters. W53completedmarker recheckedexactlyonce/reused. Xall4postsverified Japanese thenEnglish main+onestoryeach,matchingPNG/fullALT,bothmains1reply,no duplicateobserved/uncertainsend; URLsREADME+automationmemory. NoGit/GitHubmutation. NativeChromelaunchoverran19866.1134seconds/expired,notrepeated; built-inbrowser availableafterusersteering,allworkcompleted. Historicalmediaexportlatencyunresolved;directphototransfers0.664seconds.
+
+Daily Quality Loop
+- issue: searchable old IUCN CR assessment was superseded by a current official VU record.
+  priority: evidence-quality
+  tags: #latest-assessment-link #global-scope #completed-X
+  cause: search indexing and the old species URL remained accessible after reassessment.
+  next_action: followed the official latest Global link and locked the field-level assessment date before art.
+  tomorrow_change: follow a not-latest warning to the current Global assessment before Copy Lock.
