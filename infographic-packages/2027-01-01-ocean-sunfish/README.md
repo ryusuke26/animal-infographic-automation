@@ -1,6 +1,6 @@
 # Ocean Sunfish / マンボウ
 
-Status: **completed, local-ready; published on X; GitHub publication authorized and pending**.
+Status: **completed, published on GitHub and X**.
 Workflow mode: Quality Run
 Editorial classification group: Fishes
 Region: Ocean/Global, temperate open ocean; scene informed by Mediterranean adult references.
@@ -38,4 +38,9 @@ The initial automatic authorization hold was resolved by the user's direct permi
 
 [Gallery](../../gallery/index.html): 208 bilingual entries / 416 posters. Required-package build exited zero and verified this package, both languages and both thumbnails. Full identity, copy, full-size/phone-size and package QA passed; accepted artwork remains unchanged. The existing Tokyo 2026-W53 visual-reflection marker was reused.
 
-The user explicitly requested GitHub publication after X. Only this package's 20 public files, the completed INDEX entry, gallery HTML/catalog/two thumbnails, and the scoped production records are authorized for the release. Evidence, real reference photographs, diagnostic previews and unrelated older drafts remain local. GitHub publication is pending; no success is claimed before remote verification.
+The user explicitly requested GitHub publication after X. Only this package's 20 public files, the completed INDEX entry, gallery HTML/catalog/two thumbnails, and the scoped production records are authorized for the release. Evidence, real reference photographs, diagnostic previews and unrelated older drafts remain local. The content publication is verified below; its small published-state metadata closeout follows.
+
+## Verified GitHub publication
+The user-authorized content commit 606efb5173a1402bc57f80142b2217006ee6ae2c was pushed normally to the existing origin/master. The actual remote branch was independently verified equal to that commit before this publication record. The release contains20publicpackagefiles, two gallery thumbnails and five production/gallery records. All832gallery original/thumbnail uses and navigation resolve against the staged Git tree; full package QA and publication guard passed. Four accepted artwork digests are unchanged. Private evidence, real references, diagnostic previews and unrelated older drafts remain local. No force push, Git configuration or credential change. This final metadata update follows verified content publication.
+
+[Public package](https://github.com/ryusuke26/animal-infographic-automation/tree/master/infographic-packages/2027-01-01-ocean-sunfish) · [Gallery catalog](https://github.com/ryusuke26/animal-infographic-automation/blob/master/gallery/CATALOG.md)
