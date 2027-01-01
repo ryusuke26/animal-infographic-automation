@@ -1,34 +1,32 @@
 # Automation 2 Current State
-Updated: 2026-12-31T19:05:41.725967+09:00
+Updated: 2027-01-01T23:20:07.713961+09:00
 
 Replace this snapshot each run; dated history in daily-quality-loop.md.
 
 ## Workflow
-- Active unfinished daily package: NONE.
-- Next action: choose a new daily topic after full-history naming/exclusions and latest8/20 diversity checks. Never recreate or resend American Burying Beetle, Giant Sequoia, Platypus or earlier verified posts.
-- Mode: Quality Run; exactvertical2:3,Japanese first thenEnglish,3numberedillustratedexplanations; productionpolicy authoritative.
-- Exclusions: allretired/cancelledINDEX entries including Aucamp'sLivingStone andCoconutCrab; historicalSundaColugo reviewhold preserved.
+- Active unfinished daily package: NONE. Ocean Sunfish completed; X all four posts verified.
+- Next action: finish user-authorized GitHub closeout for Ocean Sunfish, verify actual remote before recording publication. Never resend the four verified X posts.
+- Mode: Quality Run; exact vertical 2:3, Japanese first then English, three numbered illustrated explanations. Production policy authoritative.
+- Exclusions: all retired/cancelled INDEX entries including Aucamp's Living Stone and Coconut Crab; historical Sunda Colugo review hold retained.
 - Standing X authorization from the user on 2026-12-27, effective 2026-12-28 Asia/Tokyo until revoked. After daily production and full visual and package QA pass, automatically publish the newly completed daily species publicly on X only as @Ryukkeai via the signed-in in-app browser. Follow the lungfish example. Publish Japanese first, then English as separate threads. Each main post uses its exact language-matched caption, one selected posting PNG and its full ALT, followed by its story reply only. No extra source reply, historical backfill, GitHub publication or Git changes. Verify account, attachments and text before sending. Check profile and local records for duplicates per language and reply. Record verified post URLs immediately in package README and automation memory, and report links and publication status. Never resend uncertain submissions. If login, permissions, QA or verification block posting, preserve completed local work, report what remains and do not claim success. Keep this authorization in current state.
 
 ## Latest completed package
-- [American Burying Beetle / ニクロフォルス・アメリカヌス](infographic-packages/2026-12-31-american-burying-beetle/README.md): completed,published onGitHubandX.
-- CurrentofficialGlobalVU A3ce ver3.1,assessed2December2025/published2026,T14760A21425637. Old1996CR URL explicitlysuperseded; followlatestGlobal link. SeparateGreenStatus/USlegalcategories excluded. Japanese titletransparentkatakanascientificname,notclaimedstandardvernacular.
-- Gouache/colored-pencil soilcutaway pair; bothinitialaccepted,zeroretries/repairs. Fivefeatures/9strings/3illustratedexplanations/full+342x513phone/four1024x1536pixelpairs/8sidecars/fullpackageQA pass. Actualprompts image-prompt-ja.md/image-prompt-en.md;2realMDCphotos local. No materialvisualblocker/humanadoptionclaim.
-- Galleryrequire-package exit0,verifiedentry/bothlanguages+thumbnails:207bilingualentries/414posters. Pendinggalleryrecovery:NONE.
+- [Ocean Sunfish / マンボウ](infographic-packages/2027-01-01-ocean-sunfish/README.md): completed, local-ready; published on X. GitHub closeout explicitly authorized by the user after X and pending verification.
+- Current official Global VU A4bd ver3.1, assessed 7 June 2011, published 2015, errata 2016; T190422A97667070 Needs updating, directly read. Adult identity separated from M. alexandrini and M. tecta. No record-weight, egg-count or rewarming claim.
+- Blue copperplate/aquatint pair, both initial posters accepted, zero retries/repairs. Actual prompts image-prompt-ja.md and image-prompt-en.md. Two real references stay local. Five diagnostic features, nine strings, three illustrated explanations, full-size/342x513 phone views, four1024x1536 pixel pairs and eight sidecars/full package QA passed. Diagrams qualitative; no human-adoption assertion.
+- Gallery required-package exited zero: verified 208 bilingual entries / 416 posters, including both new languages and thumbnails. Pending gallery recovery: NONE.
 
 ## Weekly visual reflection
-- Last completed review week:2026-W53. Exactlyone completedledger marker rechecked/reused; no duplicate reflection.
+- Last completed review week: 2026-W53. Exactly one completed ledger marker rechecked/reused; no duplicate reflection.
 
 ## Verified X publication
-- ja-main: https://x.com/Ryukkeai/status/2138569005678096665 — publicly verified, do not resend.
-- ja-story: https://x.com/Ryukkeai/status/2138569197886279714 — publicly verified, do not resend.
-- en-main: https://x.com/Ryukkeai/status/2138569627815022757 — publicly verified, do not resend.
-- en-story: https://x.com/Ryukkeai/status/2138569881964658867 — publicly verified, do not resend.
-- Japanese first,profile514to518,eachmain1matchingPNG/fullALT+exactly1story. Bothmainsreplycount1,all4URLs publiclyverified; no duplicateobserved. No uncertain submission/resend/sourcereply/backfill/deletion. OriginalproductionleftGituntouched; separateuserauthorizedGitHubcloseout nowverified.
+- ja-main: https://x.com/Ryukkeai/status/2139000617905569851 — publicly verified, do not resend.
+- ja-story: https://x.com/Ryukkeai/status/2139000826513523142 — publicly verified, do not resend.
+- en-main: https://x.com/Ryukkeai/status/2139002907777519728 — publicly verified, do not resend.
+- en-story: https://x.com/Ryukkeai/status/2139003170579943849 — publicly verified, do not resend.
+- Japanese first; final profile 518→522. Both main posts have one matching PNG/full ALT and exactly one story. Initial authorization hold resolved by direct user permission; uncertain English action was retried only after explicit duplicate-risk/resend approval. All four outcomes verified, no duplicate observed. No source reply, backfill or deletion.
 
 ## Unresolved carryover
-- Historicalbrowsermediaexportlatency unresolved. TodaydirectobservedMDCURLs yielded2realreferenceJPEGs in0.664seconds; nobrowsermediaexport retried.
-- EarliernativeChrome launch ran19866.1134seconds then continuationexpired; completedlaunch/cancellation unknown. Do not repeat. Afteruserrequestedbuilt-inbrowser,freshinventoryexposed id2 andallofficialresearch/Xactionssucceeded. Use freshbrowserinventory forfutureconnectionrecovery,notnativeapplaunch.
-
-## Verified GitHub closeout
-- User separately requestedpublication afterX. Content074e7ec4693863a40a116ef81bdbc5df1a3c1353 normallypushed toexistingorigin/master andactualremote independentlyverified equalbeforemarkingpublished. Public20files/2thumbs/5records,207galleryentries/414posters andall828original-thumbnailuses/navigation checked againstGitindex;4arthashesunchanged. Privatefiles/unrelatedolderdrafts excluded. No newXaction. Published-state metadata records this verified closeout. RoutinefutureGitHubpublication stillrequiresseparateauthorization.
+- Historical browser-media-export latency unresolved. Today's direct observed AM/FOA URLs yielded two reference JPEGs in4.939seconds after sandbox DNS failure; no media-export retry.
+- Historical native Chrome launch overrun/cancellation unknown; do not repeat. Current browser navigation/focus calls timed out around23seconds; making the existing in-app browser visible and using native AX navigation restored progress. This is an observed recovery, not a proven general fix or hard timeout guarantee.
+- GitHub publication still pending actual remote verification. Current user authorization covers this scoped closeout; future daily GitHub publication remains separate.
