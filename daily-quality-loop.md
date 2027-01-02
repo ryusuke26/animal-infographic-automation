@@ -2788,3 +2788,18 @@ Selected familiar Mola mola with unfamiliar paired-fin propulsion after latest8/
 2027-01-01T23:20:07.713961+09:00 — Ocean Sunfish X closeout: JAandENmain+onestoryeachallpublicverified,matchingPNG/fullALT,profile518to522/no duplicateobserved. Englishresendonlyafterexplicituserduplicateriskpermission; no deletion/source/backfill. GitHubnowuserauthorizedafterX; scopedreleasependingverification. Fouracceptedarthashesunchanged.
 
 2027-01-01T23:22:44.434191+09:00 — Ocean Sunfish GitHubcontentpublished: normalpushcompleted,actualremote independentlyequals606efb5173a1402bc57f80142b2217006ee6ae2c. Public20packagefiles/2thumbs/5records,208bilingualgalleryentries/416posters/all832original-thumbnailuses/navigation verifiedagainstGitindex,4arthashesunchanged. Privateevidence/references/diagnostics/olderdraftsexcluded. Xallfouruntouched. Finalpublishedmetadata commit/push/verification next. Currentrun time:2027-01-01T23:22:44.434191+09:00.
+
+## 2027-01-02 — Shaggy Mane completed local-ready
+Completed2027-01-02-shaggy-mane/Coprinus comatus/ササクレヒトヨタケ,Fungi and lichens,TemperateNorthernHemisphere-Global lawn. Latest8/20/fullhistoryaliases and variedjellyfish/roadrunnerslate checked. One ink-wash/white-gouache mossgreen pair, bothinitialaccepted,zero retries/repairs;5diagnosticfeatures/9strings/3numbered illustrated explanations/full+342x513phone/4exact1024x1536PNGpixelpairs/8offline sidecars/fullpackageQA pass. Actualprompts image-prompt-ja.md/image-prompt-en.md;3realreferencephotos/evidence staylocal. Tokyo2026-W53 completedledger rechecked exactlyonce/reused. X current browserinventoryempty/no submission; required-packagegallery follows savedINDEXcompletion. NoGit/GitHubmutation.
+- issue: IUCN primary page/PDF returned403 while the specialist site's published reproduction exposed exact taxon, category and assessment-date fields.
+- priority: fact-risk
+- tags: #official-partner-evidence #assessment-date #disclosed-access
+- cause: primary access unavailable in web/directHTTP and no live in-app browser exposed.
+- next_action: preserved exact specialistHTML with date26February2018/GlobalLC/recordID, separated2019publication/2022errata, and disclosed the route in both publicsource blocks.
+- tomorrow_change: preserve field-level date evidence and route disclosure when a published specialist reproduction is used; do not substitute publicationyear or infer unassessedstatus.
+Finished localQA: 2027-01-02T19:45:03.1888282+09:00. Gallery/publication final outcome follows.
+
+Final outcome 2027-01-02T19:46:20.8260316+09:00 : required-packagegallery exit0/209bilingualentries418posters/newJA+ENentry andboththumbnails verified. Final reinitializedCUA explicitly Browser is not available: iab; no account/duplicatecheck orpublicsendattempt, no uncertainsubmission/publicURL; Xblocked, localready. NoGit/GitHubmutation. Standingauthorizationretained; laterdailynewtopic/noautomaticbackfill.
+
+## 2027-01-02T20:52:59.782565+09:00 — Shaggy Mane user-requested evidence and publication closeout
+Direct official IUCN currentGlobalLC/ver3.1,assessed26February2018/published2019/errata2022 verified in newlyavailable in-appbrowser; earlierpartneraccesscaveat retired,sourceblocks/2sidecars updated,fullpackageQA passed,4acceptedartfilesunchanged. UserauthorizedXthenGitHub. All4XpostsverifiedJapanese first thenEnglishmain+onestoryeach,matchingPNG/fullALT360JA935EN,bothreplycounts1,freshprofile522to526/no duplicateobserved/no uncertainpublicsend. URLsREADME+Automationmemory immediately. No newdaily learning orweeklyreflection; W53pointer retained. ScopedGitHub closeout active.

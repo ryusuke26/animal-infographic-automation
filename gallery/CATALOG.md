@@ -1,6 +1,6 @@
 # 世界の生きもの図鑑
 
-全208作品。画像で日本語版、英名で英語版を開けるよ。[検索できる図鑑の使い方](README.md)
+全209作品。画像で日本語版、英名で英語版を開けるよ。[検索できる図鑑の使い方](README.md)
 
 Select a poster for Japanese or its English name for the English edition.
 
@@ -10,7 +10,7 @@ Select a poster for Japanese or its English name for the English edition.
 
 | | | | |
 |:---:|:---:|:---:|:---:|
-| [![マンボウ](thumbs/2027-01-01-ocean-sunfish-ja.webp)](../infographic-packages/2027-01-01-ocean-sunfish/images/ocean_sunfish_japanese_posting_2027-01-01.png)<br>マンボウ<br>[Ocean Sunfish](../infographic-packages/2027-01-01-ocean-sunfish/images/ocean_sunfish_english_posting_2027-01-01.png) |  |  |  |
+| [![ササクレヒトヨタケ](thumbs/2027-01-02-shaggy-mane-ja.webp)](../infographic-packages/2027-01-02-shaggy-mane/images/shaggy_mane_japanese_posting_2027-01-02.png)<br>ササクレヒトヨタケ<br>[Shaggy Mane](../infographic-packages/2027-01-02-shaggy-mane/images/shaggy_mane_english_posting_2027-01-02.png) | [![マンボウ](thumbs/2027-01-01-ocean-sunfish-ja.webp)](../infographic-packages/2027-01-01-ocean-sunfish/images/ocean_sunfish_japanese_posting_2027-01-01.png)<br>マンボウ<br>[Ocean Sunfish](../infographic-packages/2027-01-01-ocean-sunfish/images/ocean_sunfish_english_posting_2027-01-01.png) |  |  |
 
 ## 2026-12
 
