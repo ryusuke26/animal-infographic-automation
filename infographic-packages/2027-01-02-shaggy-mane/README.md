@@ -1,6 +1,6 @@
 # Shaggy Mane / ササクレヒトヨタケ
 
-Status: **completed, published on X; GitHub closeout authorized and ready**.
+Status: **completed, published on GitHub and X**.
 Workflow mode: Quality Run
 Editorial classification group: Fungi and lichens
 Region: Temperate Northern Hemisphere / Global; grassy park/lawn scene.
@@ -31,7 +31,7 @@ Published publicly as @Ryukkeai, Japanese first, then a separate English thread.
 
 The user explicitly requested renewed evidence checks and X/GitHub publication if satisfactory. Direct official IUCN inspection confirmed the poster's taxon, GlobalLC and26February2018assessment; earlier primary-access limitation resolved. Source/context blocks and sidecars now cite the official record. No artwork regeneration or changes to accepted art. The first file-chooser request through a DOM button timed out without attachment; native AX upload worked, and all public sends used native AX with verified results. DraftJS paragraph blocks were compared to the locked caption/story text; visual extra line spacing was not mistaken for added text.
 
-User-authorized GitHub closeout:20publicpackagefiles,2gallerythumbs and5scoped production/gallery records; private evidence/references/diagnostics and unrelated old drafts remain local. Content commit/push verification follows.
+User-authorized GitHub closeout:20publicpackagefiles,2gallerythumbs and5scoped production/gallery records; private evidence/references/diagnostics and unrelated old drafts remain local. Content commit 226bd0e763ce8ad8d36fd82d7ecfb9dd2736b8dc was pushed normally and actual origin/master independently verified equal before the final published-state metadata update.
 
 [Gallery](../../gallery/index.html):209bilingual entries/418posters. After completed INDEX entry, required-package build exited0 and verified this package in both languages and both thumbnails. ExistingTokyo2026-W53 completed reflection marker reused; no duplicate weekly reflection. All accepted art remains unchanged.
 
@@ -42,3 +42,8 @@ User-authorized GitHub closeout:20publicpackagefiles,2gallerythumbs and5scoped p
 - [X en-main](https://x.com/Ryukkeai/status/2139328011375923218) — publicly verified at 2027-01-02T20:49:04.555358+09:00; do not resend.
 
 - [X en-story](https://x.com/Ryukkeai/status/2139328197754040328) — publicly verified at 2027-01-02T20:49:41.850647+09:00; do not resend.
+
+## Verified GitHub publication
+User-authorized content commit 226bd0e763ce8ad8d36fd82d7ecfb9dd2736b8dc was pushed normally to the existing origin/master. The original push completed exit0, and an independent remote query matched that exact commit. The release contains20publicpackagefiles,2gallerythumbnails and5scoped production/gallery records. All209bilingualgalleryentries/418posters/836original-thumbnail uses and navigation resolve against the Git index; fullpackageQA,stagedpublicationguard andwhitespace checks passed. Four accepted artwork digests remain unchanged. Private evidence/references/diagnostics and unrelated older drafts remain local. No force push, credential or Git configuration change. The small final published-state metadata update follows verified content publication.
+
+[Public package](https://github.com/ryusuke26/animal-infographic-automation/tree/master/infographic-packages/2027-01-02-shaggy-mane) · [Gallery catalog](https://github.com/ryusuke26/animal-infographic-automation/blob/master/gallery/CATALOG.md)
